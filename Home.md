@@ -31,4 +31,8 @@ The variables breakdown:
   * Value: 2
     * Description: Target the span class "dataSectDenominator" and "dataSectNumerator"
     * URL example: Objective 1 Key Result 1 https://edwarddeaver.github.io/SyracuseDashboardJavaScript/objective1.html
-    * Image example: ![Mode 2](https://doc-08-48-docs.googleusercontent.com/docs/securesc/g1q4sl8so2kbfq89vbvvf7ohjev3hu7o/tiqq811k61maomd065q82ni11l3u9m52/1563328800000/18239672556214880591/18239672556214880591/1TqZfFNoz6hJm0E6rbrLTw7Ulii5_1shn?e=download)
+    * Image example: ![Mode 2](https://doc-08-ak-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/r102kgig1bqrsu3t18afoms4q6p9sn0m/1563328800000/18239672556214880591/*/1TqZfFNoz6hJm0E6rbrLTw7Ulii5_1shn?e=download)
+  * Value: 3
+    * Description: USED FOR FINANCIAL DATA OBJ1OKR2 Target the span class "project_dollars" "authorized_dollars" "spent_dollars" "unspent_dollars"
+    * URL example: Objective 1 Key Result 2 https://edwarddeaver.github.io/SyracuseDashboardJavaScript/objective1.html
+    * Image example: ![Mode 3](https://doc-0c-ak-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/bqsenobp81v1krjv3iap80j7bv1si247/1563328800000/18239672556214880591/*/1lZmCOOU5Bj5NNsDmrgw1copLcntbqbqY?e=download)
