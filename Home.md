@@ -27,12 +27,12 @@ The variables breakdown:
     * Description: Target the span class "dataSectDenominator"
     * URL example: Objective 3 Key Result 1 https://edwarddeaver.github.io/SyracuseDashboardJavaScript/objective3.html
     * Image example: 
-![Mode 1 ](https://doc-0g-ak-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/igkgunoi12uoni9ime8ru7p1f3l8ce15/1563328800000/18239672556214880591/*/1dG0hGb1jvNqjcjMl7gh1mWGnJKyIMUas?e=download)
+![Mode 1 ](https://github.com/EdwardDeaver/SyracuseDashboardJavaScript/raw/master/documentation/Mode1.PNG)
   * Value: 2
     * Description: Target the span class "dataSectDenominator" and "dataSectNumerator"
     * URL example: Objective 1 Key Result 1 https://edwarddeaver.github.io/SyracuseDashboardJavaScript/objective1.html
-    * Image example: ![Mode 2](https://doc-08-ak-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/r102kgig1bqrsu3t18afoms4q6p9sn0m/1563328800000/18239672556214880591/*/1TqZfFNoz6hJm0E6rbrLTw7Ulii5_1shn?e=download)
+    * Image example: ![Mode 2](https://github.com/EdwardDeaver/SyracuseDashboardJavaScript/raw/master/documentation/Mode2.PNG)
   * Value: 3
     * Description: USED FOR FINANCIAL DATA OBJ1OKR2 Target the span class "project_dollars" "authorized_dollars" "spent_dollars" "unspent_dollars"
     * URL example: Objective 1 Key Result 2 https://edwarddeaver.github.io/SyracuseDashboardJavaScript/objective1.html
-    * Image example: ![Mode 3](https://doc-0c-ak-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/bqsenobp81v1krjv3iap80j7bv1si247/1563328800000/18239672556214880591/*/1lZmCOOU5Bj5NNsDmrgw1copLcntbqbqY?e=download)
+    * Image example: ![Mode 3](https://github.com/EdwardDeaver/SyracuseDashboardJavaScript/raw/master/documentation/Mode3.PNG)
