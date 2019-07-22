@@ -1,3 +1,5 @@
 # SyracuseDashboardJavaScript wiki!
 
-[Functions](wiki/Functions)
+## [Functions](wiki/Functions)
+
+## [Data Sources](wiki/Data-Sources)
