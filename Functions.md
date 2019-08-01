@@ -115,16 +115,16 @@ The core of the app is run by the
 * Structure:
   * `ChartJSGenrate(xAxisLabel, xAxis, type, chartCanvasID, XscaleLabelName, YscaleLabelName, LegendLabel, displayLegend, displayXScale, displayYScale, displayXTicks, displayYTicks, displayBorderGridLinesXAxis, displayBorderGridLinesYAxis, displayGridLinesXAxis, displayGridLinesYAxis, numberOfValues)`
 * Variables:
-  *  xAxis
+  * xAxis
     * Type: Array
     * Description: labels in array for the x axis
-  *  type 
+  * type 
     * Type: String 
     * Description: String defines type of chart, see chartjs documentation for types
-  *  chartCanvasID 
+  * chartCanvasID 
     * Type: String 
     * Description: String that corresponds with the Canvas ID you want the chart in
-  *  XscaleLabelName
+  * XscaleLabelName
     * Type: String
     * Description: String for the X label
   * YscaleLabelName
@@ -140,7 +140,7 @@ The core of the app is run by the
     * Type: Boolean
     * Description: True or False to display X Scale.
   *  displayYScale
-    * Type: Boolan
+    * Type: Boolean
     * Description: True or False to display Y Scale.
   * displayXTicks
     * Type: Boolean
