@@ -178,3 +178,40 @@ The core of the app is run by the
   * Changes indicator numbers and objects based on input
 * Structure:
   * `setIndicators(percentageCalculation, domElement, typeToSet, mode)`
+* Variables:
+  * percentageCalculation
+    * Type: Array
+    * Description: The data you  want fed into the indicators. 
+  * domElement
+    * Type: Object: 'document.getElementsByName(TargetName)[0]'
+  * typeToSet
+    * Type: String
+    * Description: The type of data to control: money, color, number, date
+    * Values:
+      * money
+        * Description: Sets the inner html of the dom element at index to a US Dollar formatted amount.  
+      * color
+        * Description: Sets the color of the dots, the arrows on the front page and the progress message color and text on the front page. 
+          * **mode** == 1 is the dots color
+          * **mode** == 2 is the progress message color and text
+          * **mode**== 3 is the arrow direction on the front page.
+      * number
+         * Description: Just sets whatever is in percentageCalculation at index to domElement at index innerhtml.   
+      * date
+         * Description: Just sets whatever is in percentageCalculation at index to domElement at index innerhtml.   
+    
+## generateKeyBoxResult
+* Description:
+  * Creates the boxes on the front page. Acts very similar to generateKeyResult.
+* Structure: 
+  * `generateKeyBoxResult(key, TargetName, data)`
+* Variables:
+  * key
+    * Type: String
+    * Description: This is the key value for the objective in the MainPageCSV csv: example: "obj1"
+  * TargetName
+    * Type: String
+    * Description: This is the div name for each objective: example: "objective1"
+  * data
+    * Type: Data object
+    * Description: This the CSV dataset that fills the indicators on the page
