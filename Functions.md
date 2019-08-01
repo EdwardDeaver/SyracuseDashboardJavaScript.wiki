@@ -1,5 +1,4 @@
 # FUNCTIONS:
-The core of the app is run by the 
 ## generateKeyResult
 * The structure:
   * `generateKeyResult(key, TargetName, mode, keyMode, combinationData, keyResultBanner, combinedPercentData)`
