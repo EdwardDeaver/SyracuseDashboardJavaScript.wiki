@@ -139,7 +139,7 @@ The core of the app is run by the
   * displayXScale
     * Type: Boolean
     * Description: True or False to display X Scale.
-  *  displayYScale
+  * displayYScale
     * Type: Boolean
     * Description: True or False to display Y Scale.
   * displayXTicks
