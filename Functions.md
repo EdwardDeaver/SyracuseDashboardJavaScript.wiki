@@ -215,3 +215,25 @@ The core of the app is run by the
   * data
     * Type: Data object
     * Description: This the CSV dataset that fills the indicators on the page
+##  setDateData
+* Description: 
+  * Sets the date based on last commit date on github of given file url
+* Structure: 
+  * `setDateData(url,TargetName)`
+* Variables
+  * url
+    * Type: String
+    * Description: Should be github rest API url
+  * TargetName
+    * Type: String
+    * Description:  Class name where date span object sits inside. 
+
+## formatMoney
+* Description: 
+  * Formats money to the USA dollar format.
+* Structure:
+  * `formatMoney(number)`
+* Variables: 
+  * number
+    * Type: Int
+    * Description: Number that will be returned as string object. 
