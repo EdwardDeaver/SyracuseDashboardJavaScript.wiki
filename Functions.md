@@ -97,6 +97,7 @@ The core of the app is run by the
       * Description: Returns [project_dollars, authorized_dollars, spent_dollars, unspent_dollars, value, nameOfCategory]
     * Value: 4
       * Description: Returns  [cardDescription, on_time, out_of_total, dataDescription, timeDescription,movement,color]
+
 ## getData
 * Description:
   * Uses Fetch (no-cache) to get new file data
@@ -120,18 +121,60 @@ The core of the app is run by the
   *  type 
     * Type: String 
     * Description: String defines type of chart, see chartjs documentation for types
-  *  chartCanvasID - string, this corresponds with the Canvas ID you want the chart in
+  *  chartCanvasID 
     * Type: String 
-    * Description: String that t
-  *  // XscaleLabelName - String for the X label
-  *  // YscaleLabelName - String for Y label
-  *  // LegendLabel - String Label for the legend
-  *  // displayLegend - Boolean, True or False to display legend
-  *  // displayXScale - Boolean, True or False to display X Scale
-  *  // displayYScale - Boolan, True or False to display Y Scale
-  *  // displayXTicks - Boolean, True or False to display X ticks
-  *  // displayYTicks - Boolean, True or False to display Y  ticks
-  *  // displayBorderGridLinesXAxis - Boolean, True or False to display X axis gridlines
-  *  // displayBorderGridLinesYAxis - Boolean, True or False to display y axis gridlines
-  *  // displayGridLinesXAxis, displayGridLinesYAxis - Boolean, True or False
-  *  // numberOfValues - number of value
+    * Description: String that corresponds with the Canvas ID you want the chart in
+  *  XscaleLabelName
+    * Type: String
+    * Description: String for the X label
+  * YscaleLabelName
+    * Type: String
+    * Description: String for Y label
+  * LegendLabel
+    * Type: String 
+    * Description: Label for the legend.
+  * displayLegend
+    * Type: Boolean
+    * Description: True or False to display legend.
+  * displayXScale
+    * Type: Boolean
+    * Description: True or False to display X Scale.
+  *  displayYScale
+    * Type: Boolan
+    * Description: True or False to display Y Scale.
+  * displayXTicks
+    * Type: Boolean
+    * Description: True or False to display X ticks.
+  * displayYTicks
+    * Type: Boolean
+    * Description: True or False to display Y ticks.
+  * displayBorderGridLinesXAxis
+    * Type: Boolean
+    * Description: True or False to display X axis gridlines.
+  * displayBorderGridLinesYAxis
+    * Type: Boolean
+    * Description: True or False to display y axis gridlines.
+  * displayGridLinesXAxis / displayGridLinesYAxis
+    * Type: Boolean
+    * Description: True or False to display lines for y/x axis.
+  * numberOfValues
+    * Type: int
+    * Description: number of values
+
+## splitData
+* Description:
+  * Splits the data between a dataset value and the time period
+* Structure:
+  * `splitData(dataSet, keyValue)`
+* Variables:
+  * dataSet
+    * Type: 2D array
+    * Description: Holds the data
+  * keyValue
+    * Unused
+
+## setIndicators
+* Description:
+  * Changes indicator numbers and objects based on input
+* Structure:
+  * `setIndicators(percentageCalculation, domElement, typeToSet, mode)`
