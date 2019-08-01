@@ -113,3 +113,25 @@ The core of the app is run by the
   * Generates chart js charts.
 * Structure:
   * `ChartJSGenrate(xAxisLabel, xAxis, type, chartCanvasID, XscaleLabelName, YscaleLabelName, LegendLabel, displayLegend, displayXScale, displayYScale, displayXTicks, displayYTicks, displayBorderGridLinesXAxis, displayBorderGridLinesYAxis, displayGridLinesXAxis, displayGridLinesYAxis, numberOfValues)`
+* Variables:
+  *  xAxis
+    * Type: Array
+    * Description: labels in array for the x axis
+  *  type 
+    * Type: String 
+    * Description: String defines type of chart, see chartjs documentation for types
+  *  chartCanvasID - string, this corresponds with the Canvas ID you want the chart in
+    * Type: String 
+    * Description: String that t
+  *  // XscaleLabelName - String for the X label
+  *  // YscaleLabelName - String for Y label
+  *  // LegendLabel - String Label for the legend
+  *  // displayLegend - Boolean, True or False to display legend
+  *  // displayXScale - Boolean, True or False to display X Scale
+  *  // displayYScale - Boolan, True or False to display Y Scale
+  *  // displayXTicks - Boolean, True or False to display X ticks
+  *  // displayYTicks - Boolean, True or False to display Y  ticks
+  *  // displayBorderGridLinesXAxis - Boolean, True or False to display X axis gridlines
+  *  // displayBorderGridLinesYAxis - Boolean, True or False to display y axis gridlines
+  *  // displayGridLinesXAxis, displayGridLinesYAxis - Boolean, True or False
+  *  // numberOfValues - number of value
