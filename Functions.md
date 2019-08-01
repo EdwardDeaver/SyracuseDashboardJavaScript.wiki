@@ -1,5 +1,9 @@
 # FUNCTIONS:
 ## generateKeyResult
+* Description:
+  * Generates the key result data.
+* Type:
+  * ASYNC
 * The structure:
   * `generateKeyResult(key, TargetName, mode, keyMode, combinationData, keyResultBanner, combinedPercentData)`
 
@@ -57,6 +61,8 @@
 ## constructDataForMaps
 * Description:
   * It groups the data from the map into individuals categories, gets the canvas elements for the objective and creates the charts for the data. 
+* Type:
+  * ASYNC
 * The structure:
   * `constructDataForMaps(KeyResultDataSet, DataContainer)`
 * The variables:
@@ -100,6 +106,8 @@
 ## getData
 * Description:
   * Uses Fetch (no-cache) to get new file data
+* Type:
+  * ASYNC
 * Structure:
   * `getData(url)`
 * Variables:
@@ -174,7 +182,9 @@
 
 ## setIndicators
 * Description:
-  * Changes indicator numbers and objects based on input
+  * Changes indicator numbers and objects based on input.
+* Type:
+  * ASYNC
 * Structure:
   * `setIndicators(percentageCalculation, domElement, typeToSet, mode)`
 * Variables:
@@ -202,6 +212,8 @@
 ## generateKeyBoxResult
 * Description:
   * Creates the boxes on the front page. Acts very similar to generateKeyResult.
+* Type:
+  * ASYNC
 * Structure: 
   * `generateKeyBoxResult(key, TargetName, data)`
 * Variables:
