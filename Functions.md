@@ -4,6 +4,8 @@
   * Generates the key result data.
 * Type:
   * ASYNC
+* Return type:
+  * VOID
 * The structure:
   * `generateKeyResult(key, TargetName, mode, keyMode, combinationData, keyResultBanner, combinedPercentData)`
 
@@ -77,6 +79,8 @@
   * It groups the data from the map into individuals categories, gets the canvas elements for the objective and creates the charts for the data. 
 * The structure:
   * `constructDataForMaps(KeyResultDataSet, DataContainer)`
+* Return type:
+  * VOID
 * The variables:
   * KeyResultDataSet
     * Type: Map object
@@ -89,6 +93,8 @@
   * Creates arrays of data for the left side and middle data.  
 * The structure:
   * `getCategoryDeptValues(data, mode)`
+* Return type:
+  * 2D Array 
 * The variables:
   * data
     * Type: Map object
@@ -108,6 +114,8 @@
   * Uses Fetch (no-cache) to get new file data
 * Type:
   * ASYNC
+* Return type:
+  * Text Object
 * Structure:
   * `getData(url)`
 * Variables:
@@ -121,6 +129,8 @@
   * Generates chart js charts.
 * Structure:
   * `ChartJSGenrate(xAxisLabel, xAxis, type, chartCanvasID, XscaleLabelName, YscaleLabelName, LegendLabel, displayLegend, displayXScale, displayYScale, displayXTicks, displayYTicks, displayBorderGridLinesXAxis, displayBorderGridLinesYAxis, displayGridLinesXAxis, displayGridLinesYAxis, numberOfValues)`
+* Return type:
+  * VOID
 * Variables:
   * xAxis
     * Type: Array
@@ -173,6 +183,8 @@
   * Splits the data between a dataset value and the time period
 * Structure:
   * `splitData(dataSet, keyValue)`
+* Return type:
+  * 2D Array
 * Variables:
   * dataSet
     * Type: 2D array
@@ -187,6 +199,8 @@
   * ASYNC
 * Structure:
   * `setIndicators(percentageCalculation, domElement, typeToSet, mode)`
+* Return type:
+  * VOID
 * Variables:
   * percentageCalculation
     * Type: Array
@@ -216,6 +230,8 @@
   * ASYNC
 * Structure: 
   * `generateKeyBoxResult(key, TargetName, data)`
+* Return type:
+  * VOID
 * Variables:
   * key
     * Type: String
@@ -226,11 +242,14 @@
   * data
     * Type: Data object
     * Description: This the CSV dataset that fills the indicators on the page
+
 ##  setDateData
 * Description: 
   * Sets the date based on last commit date on github of given file url
 * Structure: 
   * `setDateData(url,TargetName)`
+* Return type:
+  * VOID
 * Variables
   * url
     * Type: String
@@ -244,6 +263,8 @@
   * Formats money to the USA dollar format.
 * Structure:
   * `formatMoney(number)`
+* Return type:
+  * Number Currency
 * Variables: 
   * number
     * Type: Int
