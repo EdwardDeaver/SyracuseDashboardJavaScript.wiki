@@ -59,6 +59,10 @@
       * Is the switch for the money formatting.
     * Value: 0
       * Doesn't switch. 
+  * indicatorRange
+    * Type: Array
+    * Description: Determines range for the dots coloring function in setindicators
+    * Structure: [MID, HIGH]
 
 ## constructDataForMaps
 * Description:
