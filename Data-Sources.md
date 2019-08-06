@@ -1,6 +1,5 @@
 # DATA SOURCES
 
-## All data sources are CSV(Comma Separated Values)
 
 ### combined_data_v4.csv
 This data is used for the graphs.
@@ -60,3 +59,18 @@ This data is used for index.html
   * timeDescription is a string that descripes the time in use. Ex. "since last month"	
   * movement is a number and is used for determining what arrow to put and what color for the box. -1 is a downward trend, 0 is stable, and 1 is upward. 
 
+## Settings
+
+### settings.json
+This data is used to set parameters for each key result that are loaded into generatekeyresult
+
+* values:
+    * lastModifiedDate is a string value: Ex. "July 30".
+    * objective1/2/3/4 is a map of values
+       * keyResult1/2/3/4 is a map of values
+          * key is a string that corresponds with the key in the CSVs for each objective/key result. Ex. obj1kr1.
+          * TargetName is the name value of the intended target div.
+          * mode is a number value for the generatekeyresult. 1/2/3
+          * keyMode is a number value for the generatekeyresult. 1/2
+          * money is a number value for the generatekeyresult. 0/1
+          * indicatorRange is an array value for generatekeyresult. [MID, HIGH]
