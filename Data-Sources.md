@@ -87,3 +87,4 @@ This data is used to set parameters for each key result that are loaded into gen
           * keyMode is a number value for the generatekeyresult. 1/2
           * money is a number value for the generatekeyresult. 0/1
           * indicatorRange is an array value for generatekeyresult. [MID, HIGH]
+          * lastModifiedDate is a string value: Ex. "July 30".
