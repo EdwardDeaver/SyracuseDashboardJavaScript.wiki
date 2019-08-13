@@ -23,7 +23,7 @@ This data is used for the indicator numbers on the left of rows and the middle v
   * out_of_total is a number and is used as a denominator. 
 
 ### keyResultBannerData.csv
-This data is used for key result banners data.
+This data is used for key result2 banners data.
 
 * Columns: 	OKR,category_or_dept,variable,value,on_time,out_of_total
   * OKR is a string that defined the objective and key result ex. "obj1kr1"
@@ -35,6 +35,19 @@ This data is used for key result banners data.
 
 ### FiscalObjective2.csv
 This data is used for objective 1 key result financial data. 
+
+* Columns: 	OKR,category_or_dept,variable,project_dollars,authorized_dollars,spent_dollars,unspent_dollars,value
+  * OKR is a string that defined the objective and key result ex. "obj1kr1"
+  * category_or_dept is a string that says what department the data is for.  Ex. "General City Projects	"
+  * variable is a string that is the descriptor of the value column. 
+  * project_dollars is a number and is used for project dollars row.
+  * authorized_dollars is a number and is used for authorized dollars row.
+  * spent_dollars is a number and is used for spent dollars row.
+  * unspent_dollars is a number and is used for unspent dollars row.
+  * value is a number; the data point for the middle value.
+
+### FiscalObjective3.csv
+This data is used for objective 1 key result 3 financial data. 
 
 * Columns: 	OKR,category_or_dept,variable,project_dollars,authorized_dollars,spent_dollars,unspent_dollars,value
   * OKR is a string that defined the objective and key result ex. "obj1kr1"
